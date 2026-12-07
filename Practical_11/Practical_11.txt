@@ -1,0 +1,39 @@
+Program 11:
+Title of program: Cloud Computing Service Models (IaaS, PaaS, and SaaS) Practical Activity
+
+Aim:
+To understand the core cloud computing service models—IaaS, PaaS, and SaaS—and perform a practical cloud-based activity demonstrating each model.
+
+Theory:
+1. IaaS (Infrastructure as a Service): Provides virtualized computing infrastructure such as virtual machines, storage, and networks over the Internet (e.g., Google Compute Engine, Amazon EC2). In simple terms, renting a server from the cloud.
+2. PaaS (Platform as a Service): Provides a managed platform for developing, testing, and deploying applications without managing underlying servers or OS maintenance (e.g., Google App Engine, Azure App Service).
+3. SaaS (Software as a Service): Delivers complete, ready-to-use software applications directly over the Internet without installation or infrastructure management (e.g., Google Docs, Gmail, Microsoft 365).
+
+Comparison Table:
+- IaaS | Provides virtualized computing infrastructure | Google Compute Engine, AWS EC2
+- PaaS | Provides a managed platform to develop/deploy apps | Google App Engine, Azure App Service
+- SaaS | Provides ready-to-use software over the web | Google Docs, Gmail, Microsoft 365
+
+Practical Implementation:
+
+Part A – IaaS (Google Compute Engine):
+1. Open Google Cloud Console and navigate to Compute Engine -> VM Instances -> Create Instance.
+2. Set VM Name to 'cloud-lab', choose Operating System as 'Ubuntu Linux', select a basic machine configuration, and click Create.
+3. Once running, click 'SSH' to open the browser-based Linux terminal and execute:
+   pwd
+   ls
+   mkdir cloudlab
+   cd cloudlab
+   echo "Hello Cloud" > test.txt
+   cat test.txt
+
+Observation (IaaS): The Ubuntu VM was successfully provisioned in the cloud and accessed via SSH, outputting 'Hello Cloud' from test.txt.
+
+Part B – PaaS (Google App Engine):
+Open Google App Engine in the Cloud Console. Developers can upload and deploy web applications directly while Google automatically manages scaling, runtime patching, and server hardware. This demonstrates PaaS.
+
+Part C – SaaS (Google Docs):
+Open Google Docs in a web browser, create a new document, type sample text, and save/share it online. No local software installation or server management is required. This demonstrates SaaS.
+
+Result:
+The IaaS, PaaS, and SaaS cloud service models were studied and verified successfully. IaaS was demonstrated by deploying and using a cloud VM, while PaaS and SaaS were demonstrated through Google App Engine and Google Docs.

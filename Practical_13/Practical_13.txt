@@ -1,0 +1,42 @@
+Program 13:
+Title of program: Understanding Virtualization by Creating and Using a Virtual Machine in VirtualBox
+
+Aim:
+To understand the concept of hardware virtualization by creating, configuring, and operating an Ubuntu Linux virtual machine inside Oracle VM VirtualBox.
+
+Theory:
+Virtualization enables a single physical computer (host) to run multiple isolated virtual computers called Virtual Machines (guests) using a hypervisor such as Oracle VirtualBox. Each Virtual Machine has its own allocated CPU cores, RAM, virtual hard disk, network interface, and operating system.
+
+Physical Computer --> Oracle VirtualBox (Hypervisor) --> Virtual Machine --> Ubuntu Linux
+
+Procedure:
+
+Part A – Creating the Virtual Machine:
+1. Install and launch Oracle VM VirtualBox.
+2. Click 'New', set VM Name as 'Ubuntu-Lab', Type as 'Linux', and Version as 'Ubuntu (64-bit)'.
+3. Allocate 2048 MB (2 GB) of RAM and create a dynamically allocated VDI virtual hard disk of 20 GB.
+4. Attach the downloaded Ubuntu ISO file, start the VM, and complete the Ubuntu OS installation.
+
+Part B – Using the Virtual Machine:
+Start Ubuntu-Lab, open the Terminal, and run the following commands:
+pwd
+ls
+mkdir lab
+cd lab
+echo "Virtualization Lab" > test.txt
+cat test.txt
+uname -a
+free -h
+
+Observation Table:
+1 | Virtualization software | Oracle VM VirtualBox
+2 | Virtual machine name    | Ubuntu-Lab
+3 | Guest operating system  | Ubuntu Linux (64-bit)
+4 | RAM allocated           | 2048 MB (2 GB)
+5 | Virtual disk size       | 20 GB (VDI, Dynamically Allocated)
+6 | Directory created       | lab
+7 | File created            | test.txt
+8 | File content displayed  | Virtualization Lab
+
+Result:
+A virtual machine named Ubuntu-Lab was successfully created in Oracle VirtualBox, Ubuntu Linux was installed as the guest OS, and basic Linux operations were verified inside the virtualized environment.

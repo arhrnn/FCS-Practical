@@ -1,0 +1,71 @@
+Program 3:
+Title of program: Basic Commands of Linux OS: Navigation, File Manipulation, Viewing, whereis and whatis
+
+Objective:
+To build command-line interface (CLI) fluency in Linux by practicing filesystem navigation (ls, cd), file manipulation (cp, mv, rm), file viewing (cat, less), and command lookup utilities (whereis, whatis) along with their common options.
+
+Practical Procedure:
+
+1. Directory Setup and Navigation:
+Open the terminal, verify your current working location, and create a structured practice folder:
+1. pwd
+2. mkdir -p ~/shell_exercise/records
+3. cd ~/shell_exercise
+
+2. File Generation, Copying, and Renaming:
+Create a multi-line text file using output redirection, duplicate it into the records folder, and rename the original file:
+1. echo "Entry A: Fundamentals of Linux shell navigation" > activity.txt
+2. echo "Entry B: Managing files via CLI utilities" >> activity.txt
+3. cp -v activity.txt records/activity_copy.txt
+4. mv -v activity.txt log_main.txt
+
+3. Inspecting File Contents:
+Display the file with line numbers via cat, and examine a larger system configuration file page-by-page using less (press q to return to the prompt):
+1. cat -n log_main.txt
+2. less /etc/passwd
+
+4. Locating Binaries and Manual Summaries:
+Identify executable and manual paths using whereis, and pull concise single-line command descriptions using whatis:
+1. whereis ls
+2. whatis cat
+3. whatis less
+
+5. Workspace Cleanup:
+Navigate back to your home directory and safely remove the temporary exercise folder using interactive confirmation:
+1. cd ~
+2. rm -r -i ~/shell_exercise
+
+Reference Guide: Commands and Common Options:
+
+- ls | Syntax: ls [OPTIONS] [PATH]
+  Description & Useful Flags: Lists directory contents. Key options: -l (detailed listing showing permissions, owner, size, and timestamp), -a (includes hidden files starting with .), -h (displays sizes in KB/MB/GB), -R (lists subdirectories recursively), -t (sorts entries by newest modification time).
+  Example: ls -lah /var/log
+
+- cd | Syntax: cd [PATH]
+  Description & Useful Flags: Switches the active shell directory. Common shortcuts: cd or cd ~ (returns to home directory), cd .. (moves up to parent folder), cd - (toggles to the previous directory), cd / (jumps to root directory).
+
+- cp | Syntax: cp [OPTIONS] SRC DEST
+  Description & Useful Flags: Copies files or directories. Key options: -r / -R (copies directories recursively), -i (asks before overwriting existing files), -v (prints verbose copy progress), -u (copies only if source is newer).
+
+- mv | Syntax: mv [OPTIONS] SRC DEST
+  Description & Useful Flags: Relocates or renames files and folders. Key options: -i (confirms before overwriting), -f (overwrites silently without prompting), -v (displays move operations), -n (prevents overwriting existing targets).
+
+- rm | Syntax: rm [OPTIONS] TARGET...
+  Description & Useful Flags: Unlinks and permanently removes files or directories. Key options: -r / -R (deletes folders and nested contents recursively), -f (forces deletion without prompts), -i (prompts interactively before each removal), -d (deletes empty directories).
+
+- cat | Syntax: cat [OPTIONS] FILE...
+  Description & Useful Flags: Prints entire file contents directly to standard output. Key options: -n (numbers every line), -b (numbers only non-blank lines), -E (appends $ at line endings), -s (merges consecutive blank lines into one).
+
+- less | Syntax: less [OPTIONS] FILE
+  Description & Useful Flags: Opens files in a scrollable, memory-efficient pager. Useful flags & keys: -N (shows line numbers), /keyword (searches forward), g (jumps to start), G (jumps to end), q (exits viewer).
+
+- whereis | Syntax: whereis [OPTIONS] CMD
+  Description & Useful Flags: Finds paths for executable binaries (-b), manual documentation (-m), and source files (-s).
+  Example: whereis -b gcc
+
+- whatis | Syntax: whatis [OPTIONS] CMD
+  Description & Useful Flags: Outputs a one-line manual description of a command. Supports -w (wildcard matching) and -r (regular expressions).
+  Example: whatis cp mv rm
+
+Conclusion / Result:
+Fundamental Linux commands for directory traversal, file management, content inspection, and system documentation lookup—alongside their standard options—were successfully executed and verified in the terminal.

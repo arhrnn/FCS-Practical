@@ -1,0 +1,57 @@
+Program 8:
+Title of program: Basic Concepts of Version Control and Fundamental Git Operations
+
+Objective:
+To understand Distributed Version Control Systems (DVCS) using Git and perform fundamental operations including Git configuration, repository initialization, staging, committing, inspecting diffs, and viewing commit history.
+
+Installation and Initial Configuration:
+Install Git on Ubuntu using apt and configure global username, email, and default branch name:
+sudo apt update
+sudo apt install git -y
+git config --global user.name "Aditya Yadav"
+git config --global user.email "aditya.yadav@example.com"
+git config --global init.defaultBranch main
+git config --list
+
+Hands-On Lab Procedure:
+
+Step 1: Repository Initialization
+mkdir ~/git_demo
+cd ~/git_demo
+git init
+
+Step 2: Creating Files and Checking Status
+echo "# Git Fundamentals Demo" > README.md
+echo "console.log('Hello Git');" > app.js
+git status
+
+Step 3: Staging Changes
+git add README.md
+git add .
+git status
+
+Step 4: Committing Staged Changes
+git commit -m "Initial commit: Add README.md and app.js"
+git status
+
+Step 5: Modifying Files and Viewing Differences
+echo "This lab covers basic Git operations." >> README.md
+git diff
+git add README.md
+git commit -m "docs: Update README with lab summary"
+
+Step 6: Viewing Commit History
+git log
+git log --oneline
+git log --stat
+
+Summary of Fundamental Git Commands:
+- git init            : Initializes a new empty Git repository in the current directory
+- git status          : Shows the state of the working directory and staging area
+- git add <file> / .  : Stages specific or all modified/untracked files for commit
+- git commit -m "msg" : Records staged snapshots permanently into local repository history
+- git diff            : Displays line-by-line unstaged modifications
+- git log --oneline   : Displays condensed single-line commit history
+
+Result:
+A local Git repository was successfully initialized, files were staged and committed across multiple revisions, differences were inspected using git diff, and the commit history was reviewed using git log.

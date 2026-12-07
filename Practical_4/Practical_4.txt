@@ -1,0 +1,52 @@
+Program 4:
+Title of program: Execute Directory-Oriented Commands: cd, pwd, mkdir, rmdir and Their Options
+
+Objective:
+To navigate and manage the Linux filesystem hierarchy using directory-specific commands (pwd, cd, mkdir, rmdir), handle logical vs. physical paths, set directory permissions at creation time, and safely remove nested empty directories.
+
+Commands and Procedure:
+
+1. pwd [OPTION] (Print Working Directory)
+Displays the full absolute path of the current working directory.
+-L (Logical): Prints the value of $PWD including symbolic link paths (default).
+-P (Physical): Resolves all symbolic links and displays the actual physical directory path.
+
+cd link_dir
+pwd -L
+pwd -P
+
+2. cd [OPTION] [DIRECTORY] (Change Directory)
+Changes the current shell working directory to the specified target path.
+cd / cd ~ : Navigates to the user's home directory ($HOME).
+cd .. : Moves one level up to the parent directory.
+cd - : Switches back to the previous working directory ($OLDPWD).
+cd / : Switches directly to the root directory.
+cd -P : Follows physical directory paths instead of symbolic links.
+
+3. mkdir [OPTIONS] DIRECTORY... (Make Directories)
+Creates one or more new directories at the given paths.
+-p (--parents): Creates parent directories as needed without throwing an error if they already exist.
+-m (--mode): Sets permission bits (such as 755) at the time of creation.
+-v (--verbose): Prints a message for every directory created.
+
+mkdir -pm 755 app/build/logs/2026
+mkdir -pv grandparent/parent/nested
+
+4. rmdir [OPTIONS] DIRECTORY... (Remove Empty Directories)
+Deletes empty directories safely by refusing to remove directories that contain files or non-empty subdirectories.
+-p (--parents): Removes the specified directory and its empty parent directories recursively.
+-v (--verbose): Displays diagnostic output for each directory removed.
+--ignore-fail-on-non-empty: Suppresses error messages if a directory is not empty.
+
+rmdir -pv grandparent/parent/nested
+
+Sample Output:
+mkdir: created directory 'grandparent'
+mkdir: created directory 'grandparent/parent'
+mkdir: created directory 'grandparent/parent/nested'
+rmdir: removing directory, 'grandparent/parent/nested'
+rmdir: removing directory, 'grandparent/parent'
+rmdir: removing directory, 'grandparent'
+
+Result:
+Directory-oriented Linux commands (pwd, cd, mkdir, rmdir) and their options (-L, -P, -p, -m, -v) were successfully executed and verified.

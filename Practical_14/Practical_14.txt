@@ -1,0 +1,33 @@
+Program 14:
+Title of program: Analyzing Computer System Performance Using Linux Monitoring Commands
+
+Aim:
+To analyze Linux computer system performance by monitoring CPU utilization, memory usage, disk I/O activity, and running processes using top, htop, vmstat, iostat, and free.
+
+Theory and Procedure:
+Linux includes built-in and installable command-line utilities for real-time system performance diagnostics:
+
+1. top
+Displays a real-time dynamic view of running processes, PIDs, CPU utilization, and memory usage. Press 'q' to exit.
+
+2. htop
+Provides a color-coded, interactive process viewer showing per-core CPU bars, memory/swap meters, and process trees. Install via 'sudo apt install htop' if needed. Press 'F10' to exit.
+
+3. vmstat / vmstat 2
+Displays virtual memory, process queue, swap, I/O, and CPU summary statistics. Running 'vmstat 2' refreshes output every 2 seconds (press Ctrl+C to stop).
+
+4. iostat / iostat 2
+Reports CPU utilization and disk input/output read/write statistics per storage device. Install via 'sudo apt install sysstat' if not available.
+
+5. free -h
+Displays total, used, free, shared, buff/cache, available RAM, and swap memory in human-readable format.
+
+Observation Table:
+1 | top      | CPU & Running Processes | Displayed live PIDs, %CPU, %MEM, load average, and task states
+2 | htop     | CPU, Memory & Processes | Interactive view with per-core CPU usage bars and memory meters
+3 | vmstat 2 | CPU, Memory & Swap      | Continuous 2-sec stats for runnable procs, free/cache RAM, and CPU idle %
+4 | iostat 2 | Disk I/O Activity       | Displayed device read/write throughput (kB_read/s, kB_wrtn/s) and %iowait
+5 | free -h  | Memory & Swap Usage     | Displayed total, used, free, buff/cache, and available RAM clearly
+
+Result:
+The performance of the Linux system was successfully analyzed by monitoring CPU utilization, memory consumption, disk I/O activity, and active processes using top, htop, vmstat, iostat, and free.

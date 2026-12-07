@@ -1,0 +1,34 @@
+Here is the plain-text extraction for **Practical_1.txt**, covering **Program 1: Installation, Configuration and Customization of Linux on VirtualBox**.
+
+```text
+Program 1:
+Title of program: Installation, Configuration and Customization of Linux on VirtualBox
+
+Aim / Objective:
+To deploy, set up, and customize an Ubuntu Linux operating system inside an Oracle VM VirtualBox virtual environment through a structured, step-by-step installation process.
+
+Overview of Linux:
+Linux is an open-source, Unix-like operating system kernel first created by Linus Torvalds in 1991. It serves as the foundational layer for numerous Linux distributions—including Ubuntu, Debian, and Fedora—which package the kernel together with system utilities, libraries, and user interfaces to form complete operating systems. Distributed under the GNU General Public License (GPL), Linux permits users to inspect, alter, and redistribute its source code freely. Because of its reliability, strong security model, and high efficiency, it is extensively deployed across cloud servers, personal workstations, embedded hardware, and software development setups.
+
+Installation Procedure:
+1. Download and Install VirtualBox: Navigate to the official Oracle VirtualBox portal (https://www.virtualbox.org/) and download the installation package compatible with your host operating system. Launch the setup file and follow the prompts to finish installing the hypervisor.
+2. Obtain the Ubuntu ISO Image: Visit the official Ubuntu website and download the installation ISO file for a Long-Term Support release (such as Ubuntu 24.04 LTS or 22.04 LTS).
+3. Initialize a New Virtual Machine: Launch Oracle VM VirtualBox and select the New icon from the toolbar. Provide a clear name for your virtual machine (for example, Ubuntu-Lab-VM), verify that Type is set to Linux and Version is set to Ubuntu (64-bit), and proceed by clicking Next.
+4. Configure Memory (RAM): Assign an appropriate amount of system memory to the guest machine. Allocating at least 2048 MB (2 GB)—or 4096 MB (4 GB) if your host system has sufficient spare RAM—ensures responsive performance without slowing down the host OS. Click Next to continue.
+5. Create a Virtual Storage Drive: In the Hard Disk configuration screen, choose the option Create a virtual hard disk now and click Create.
+6. Choose Disk Image Format: Keep the default disk format selected as VDI (VirtualBox Disk Image) and click Next.
+7. Select Storage Allocation Method: Opt for Dynamically allocated storage so that the virtual disk file expands gradually as data is added rather than occupying the full capacity upfront. Click Next.
+8. Specify Disk Location and Capacity: Select the destination folder where the virtual disk will reside, set the storage limit (typically between 15 GB and 25 GB), and click Create.
+9. Adjust Processor and Mount the ISO: Highlight the newly created VM in the VirtualBox Manager and open Settings.
+   a. Go to System > Processor and assign the desired number of virtual CPU cores (2 cores recommended).
+   b. Go to Storage, click the empty optical drive under the storage controller, select the disc icon on the right, and browse to attach your downloaded Ubuntu ISO file. Click OK to save changes.
+10. Run the OS Installation Wizard: Click Start to power on the virtual machine and boot from the mounted ISO. Complete the on-screen Ubuntu setup prompts—configuring your preferred language, keyboard layout, regional time zone, and login credentials. After the installation finishes, eject the virtual ISO file from the optical drive and reboot the VM into your new Ubuntu desktop.
+
+Output:
+After completing all configuration steps and installing the guest OS, the Ubuntu virtual machine runs smoothly inside Oracle VM VirtualBox Manager. (Screenshots included in original PDF.)
+
+Result:
+Ubuntu Linux was successfully installed, configured, and verified on an Oracle VM VirtualBox virtual machine.
+```
+
+Ready for **Practical 2** whenever you are!

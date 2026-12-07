@@ -1,0 +1,27 @@
+Program 12:
+Title of program: Creating and Configuring a Cloud-Based Virtual Machine and Performing Basic Linux Operations
+
+Aim:
+To create and configure a cloud-based Ubuntu Linux Virtual Machine using Google Cloud Compute Engine and perform basic Linux file and system inspection operations.
+
+Procedure:
+1. Open Google Cloud Console and sign in with an authorized account.
+2. Navigate to Navigation Menu -> Compute Engine -> VM Instances and click 'Create Instance'.
+3. Configure the VM with VM Name: cloud-lab-vm, Operating System / Boot Disk: Ubuntu Linux, Machine Type: Small/basic configuration (e2-micro), and Network: Default. Click Create.
+4. Once the VM status shows running, locate cloud-lab-vm and click 'SSH' to open the Linux terminal in the browser.
+5. Execute basic Linux operations for directory management, file creation, and system monitoring.
+
+Observation Table:
+1  | Current directory | pwd                                    | /home/aditya
+2  | List files        | ls                                     | Lists files/folders in home directory
+3  | Create directory  | mkdir cloudlab                         | Directory 'cloudlab' created
+4  | Change directory  | cd cloudlab                            | Working directory changed to ~/cloudlab
+5  | Create file       | echo "Cloud Computing Lab" > test.txt  | File test.txt created with text
+6  | Display file      | cat test.txt                           | Cloud Computing Lab
+7  | Current user      | whoami                                 | aditya
+8  | Check memory      | free -h                                | Displays total, used, and available RAM
+9  | Check disk space  | df -h                                  | Displays filesystem partitions and usage %
+10 | Linux information | uname -a                               | Displays Ubuntu Linux kernel & x86_64 info
+
+Result:
+A cloud-based Ubuntu Linux virtual machine (cloud-lab-vm) was successfully created and configured on Google Cloud Compute Engine, and all basic Linux file and system commands were executed and verified.

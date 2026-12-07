@@ -15,35 +15,56 @@ This repository contains the lab practical file and coursework for **Fundamental
 
 ## Index of Practicals
 
-| Sr. No. | Practical Title | Key Topics / Tools |
-| :---: | :--- | :--- |
-| **1** | Installation, Configuration and Customization of Linux on VirtualBox | Oracle VM VirtualBox, Ubuntu LTS |
-| **2** | Introduction to GCC Compiler, Compilation, Execution, Time Stamping and Makefile | `gcc`, `stat`, `touch`, `make`, `Makefile` |
-| **3** | Basic Commands of Linux OS | `ls`, `cd`, `cp`, `mv`, `rm`, `cat`, `less`, `whereis`, `whatis` |
-| **4** | Directory-Oriented Commands in Linux | `cd`, `pwd`, `mkdir`, `rmdir` |
-| **5** | Basic System and User Status Commands in Linux | `whoami`, `id`, `who`, `sudo`, `uname`, `uptime`, `free`, `man` |
-| **6** | Process Creation and Management using System Calls | `fork()`, `exec()`, `wait()` in C |
-| **7** | Linux Memory Management Commands and Allocation System Calls | `free`, `vmstat`, `pmap`, `malloc()`, `sbrk()`, `mmap()` |
-| **8** | Basic Concepts of Version Control and Fundamental Git Operations | `git init`, `add`, `commit`, `diff`, `log` |
-| **9** | Basic Linux Command-Line Operations for File Management and Command Help | `head`, `tail`, `man`, `whatis`, `--help` |
-| **10** | Creating and Managing a GitHub Repository and Synchronizing Repositories | `git remote`, `push`, `clone`, `fetch`, `pull` |
-| **11** | Cloud Computing Service Models (IaaS, PaaS, and SaaS) | Google Compute Engine, App Engine, Google Docs |
-| **12** | Creating and Configuring a Cloud-Based Virtual Machine | GCP VM Instance, SSH, Linux CLI |
-| **13** | Understanding Virtualization using VirtualBox | Hypervisor, Guest OS setup |
-| **14** | Analyzing Computer System Performance using Linux Monitoring Commands | `top`, `htop`, `vmstat`, `iostat`, `free` |
+| Sr. No. | Practical Title | Key Topics / Tools | File |
+| :---: | :--- | :--- | :--- |
+| **1** | Installation, Configuration and Customization of Linux on VirtualBox | Oracle VM VirtualBox, Ubuntu LTS | [`Practical_1.txt`](./Practical_1/Practical_1.txt) |
+| **2** | Introduction to GCC Compiler, Compilation, Execution, Time Stamping and Makefile | `gcc`, `stat`, `touch`, `make`, `Makefile` | [`Practical_2.txt`](./Practical_2/Practical_2.txt) |
+| **3** | Basic Commands of Linux OS | `ls`, `cd`, `cp`, `mv`, `rm`, `cat`, `less`, `whereis`, `whatis` | [`Practical_3.txt`](./Practical_3/Practical_3.txt) |
+| **4** | Directory-Oriented Commands in Linux | `cd`, `pwd`, `mkdir`, `rmdir` | [`Practical_4.txt`](./Practical_4/Practical_4.txt) |
+| **5** | Basic System and User Status Commands in Linux | `whoami`, `id`, `who`, `sudo`, `uname`, `uptime`, `free`, `man` | [`Practical_5.txt`](./Practical_5/Practical_5.txt) |
+| **6** | Process Creation and Management using System Calls | `fork()`, `exec()`, `wait()` in C | [`Practical_6.txt`](./Practical_6/Practical_6.txt) |
+| **7** | Linux Memory Management Commands and Allocation System Calls | `free`, `vmstat`, `pmap`, `malloc()`, `sbrk()`, `mmap()` | [`Practical_7.txt`](./Practical_7/Practical_7.txt) |
+| **8** | Basic Concepts of Version Control and Fundamental Git Operations | `git init`, `add`, `commit`, `diff`, `log` | [`Practical_8.txt`](./Practical_8/Practical_8.txt) |
+| **9** | Basic Linux Command-Line Operations for File Management and Command Help | `head`, `tail`, `man`, `whatis`, `--help` | [`Practical_9.txt`](./Practical_9/Practical_9.txt) |
+| **10** | Creating and Managing a GitHub Repository and Synchronizing Repositories | `git remote`, `push`, `clone`, `fetch`, `pull` | [`Practical_10.txt`](./Practical_10/Practical_10.txt) |
+| **11** | Cloud Computing Service Models (IaaS, PaaS, and SaaS) | Google Compute Engine, App Engine, Google Docs | [`Practical_11.txt`](./Practical_11/Practical_11.txt) |
+| **12** | Creating and Configuring a Cloud-Based Virtual Machine | GCP VM Instance, SSH, Linux CLI | [`Practical_12.txt`](./Practical_12/Practical_12.txt) |
+| **13** | Understanding Virtualization using VirtualBox | Hypervisor, Guest OS setup | [`Practical_13.txt`](./Practical_13/Practical_13.txt) |
+| **14** | Analyzing Computer System Performance using Linux Monitoring Commands | `top`, `htop`, `vmstat`, `iostat`, `free` | [`Practical_14.txt`](./Practical_14/Practical_14.txt) |
 
 ## Repository Contents
 
 ```text
 .
-├── Fundamentals_of_Computer_Science_Practical_File_Formatted-v2.docx   # Final formatted practical file
-├── programs/                                                           # (Optional) C source files & Makefiles
-│   ├── hello.c
-│   ├── calc/
-│   ├── fork_demo.c
-│   ├── exec_demo.c
-│   ├── wait_demo.c
-│   └── sbrk_demo.c
+├── FCS_Practical_2610990759.pdf   # Overall practical file (PDF)
+├── Practical_1/
+│   └── Practical_1.txt
+├── Practical_2/
+│   └── Practical_2.txt
+├── Practical_3/
+│   └── Practical_3.txt
+├── Practical_4/
+│   └── Practical_4.txt
+├── Practical_5/
+│   └── Practical_5.txt
+├── Practical_6/
+│   └── Practical_6.txt
+├── Practical_7/
+│   └── Practical_7.txt
+├── Practical_8/
+│   └── Practical_8.txt
+├── Practical_9/
+│   └── Practical_9.txt
+├── Practical_10/
+│   └── Practical_10.txt
+├── Practical_11/
+│   └── Practical_11.txt
+├── Practical_12/
+│   └── Practical_12.txt
+├── Practical_13/
+│   └── Practical_13.txt
+├── Practical_14/
+│   └── Practical_14.txt
 └── README.md
 ```
 

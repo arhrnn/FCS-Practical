@@ -1,0 +1,118 @@
+Program 2:
+Title of program: Introduction to GCC Compiler, Compilation, Execution, Time Stamping and Makefile
+
+Objective:
+To understand the basics of the GNU Compiler Collection (GCC), compile and execute C programs on Linux, inspect and modify file timestamps using stat and touch, and automate multi-file compilation using a Makefile.
+
+Basics and Installation of GCC on Linux:
+The GCC (GNU Compiler Collection) is an open-source suite of compilers developed by the GNU Project supporting C, C++, Fortran, and other languages. Most Linux distributions come with GCC pre-installed, or it can be installed via the build-essential package.
+
+Step 1: Update the package list
+Execute the following command in the terminal to update local package repositories:
+sudo apt update
+
+Step 2: Install the build-essential package
+This package installs gcc, g++, and the make utility. Execute:
+sudo apt install build-essential
+
+Step 3: Verify the installation
+Verify the installed GCC version by running:
+gcc --version
+
+Time Stamping in Linux:
+Timestamps record when actions are performed on a file. Linux maintains three primary timestamps for every file, which can be viewed using the stat command:
+- Access timestamp: Indicates the last time a file was read or accessed.
+- Modified timestamp: Indicates the last time the file's contents were modified.
+- Change timestamp: Indicates the last time the file's metadata (such as permissions or ownership) was changed.
+
+We can also manually modify the access (-a) and modification (-m) timestamps using the touch command with the -t option, for example:
+touch -a -t 200001181025.16 g4.txt
+touch -m -t 200001181025.16 g4.txt
+
+In the terminal workflow, we create a directory g4, create and edit g4.txt, inspect its timestamps with stat g4.txt, update both access and modify timestamps using touch, and finally clean up the files (rm g4.txt, rmdir g4). (Terminal screenshots included in original PDF.)
+
+Compilation and Execution of a C Program:
+Create a simple C program named hello.c using touch hello.c and write the following code using vi or nano:
+
+#include <stdio.h>
+void main()
+{
+    printf("hello");
+}
+
+Now compile the program using:
+gcc hello.c
+
+This produces the default executable file a.out. Execute the program using:
+./a.out
+
+Automating Execution Using Makefile:
+When a C project consists of multiple source files and header files, compiling each file manually becomes tedious. A Makefile automates the build process by recompiling only the files whose dependencies have changed.
+
+Create five files in the working directory: main.c, add.c, sub.c, mul.c, and calc.h.
+
+1. calc.h:
+int add(int, int);
+int sub(int, int);
+int mul(int, int);
+
+2. add.c:
+#include <stdio.h>
+#include "calc.h"
+int add(int a, int b)
+{
+    return a + b;
+}
+
+3. sub.c:
+#include <stdio.h>
+#include "calc.h"
+int sub(int a, int b)
+{
+    return a - b;
+}
+
+4. mul.c:
+#include <stdio.h>
+#include "calc.h"
+int mul(int a, int b)
+{
+    return a * b;
+}
+
+5. main.c:
+#include <stdio.h>
+#include "calc.h"
+int main()
+{
+    int a, b, c;
+    printf("Welcome to main\n");
+    a = add(3, 4);
+    printf("sum is %d\n", a);
+    b = sub(3, 2);
+    printf("sub is %d\n", b);
+    c = mul(3, 2);
+    printf("mul is %d\n", c);
+    return 0;
+}
+
+6. makefile:
+Create a file named makefile using nano makefile and add the following build rules (indented with a Tab):
+
+test.exe: main.o add.o sub.o mul.o
+	gcc -o test.exe main.o add.o sub.o mul.o
+main.o: main.c calc.h
+	gcc -c main.c
+add.o: add.c calc.h
+	gcc -c add.c
+sub.o: sub.c calc.h
+	gcc -c sub.c
+mul.o: mul.c calc.h
+	gcc -c mul.c
+clean:
+	rm -f *.o *.exe
+
+Run make in the terminal to automatically compile all object files and link them into test.exe. Then run ./test.exe to view the output, or make clean to remove generated object and executable files.
+
+Result:
+The GCC compiler was successfully installed and verified, file timestamps were inspected and modified using stat and touch, a C program was compiled and executed, and multi-file compilation was successfully automated using a Makefile.

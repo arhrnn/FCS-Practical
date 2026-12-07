@@ -1,0 +1,80 @@
+Program 5:
+Title of program: Execute Basic System and User Status Commands in Linux
+
+Objective:
+To practice Linux user identity management, privilege escalation, system health monitoring, built-in documentation lookup, and terminal control commands (su, sudo, man, help, history, who, whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot, clear).
+
+1. User Identity and Session Management:
+
+whoami
+Displays the effective username of the current logged-in session.
+
+id [OPTIONS] [USERNAME]
+Prints user ID (UID), primary group ID (GID), and supplementary groups. Options: -u (UID only), -g (primary GID), -G (all GIDs), -n (names instead of numbers). Example: id -un
+
+who [OPTIONS]
+Displays currently logged-in users. Options: -H (column headings), -b (last system boot time), -a (all session details).
+
+tty [OPTIONS]
+Prints the terminal device filename connected to standard input (e.g., /dev/pts/0). Option -s runs in silent mode.
+
+2. Privilege Escalation Commands:
+
+su [OPTIONS] [USER]
+Switches the current shell session to another user account. Use '-' or '-l' for a full login shell and '-c' to execute a single command. Example: su - developer
+
+sudo [OPTIONS] COMMAND
+Runs a command with superuser (root) or specified user privileges. Options: -u <user> (run as user), -i (root login shell), -l (list allowed privileges), -v (refresh timestamp), -k (invalidate cached credentials).
+
+3. System Telemetry and Environment Commands:
+
+uname [OPTIONS]
+Prints system and kernel details. Options: -a (all info), -s (kernel name), -r (kernel release), -m (hardware architecture such as x86_64).
+
+uptime [OPTIONS]
+Shows how long the system has been running, logged-in user count, and 1, 5, and 15-minute load averages. Options: -p (pretty format), -s (running since date/time).
+
+free [OPTIONS]
+Displays physical RAM and swap usage. Options: -h (human-readable), -m (megabytes), -g (gigabytes), -s <sec> (continuous update).
+
+hostname [OPTIONS]
+Displays or sets the system's network hostname. Options: -i (IP bound to hostname), -I (all interface IPs), -f (FQDN).
+
+date [OPTIONS] [+FORMAT]
+Displays or sets the system date and time. Options: -u (UTC time), +"%Y-%m-%d %H:%M:%S" (custom format), -s (set date as root).
+
+cal [OPTIONS] [[MONTH] YEAR]
+Displays a terminal calendar. Options: -3 (previous, current, next month), -y (entire year), -j (Julian day numbers).
+
+4. Help and Navigation Aids:
+
+man [SECTION] COMMAND
+Opens the manual reference page for a command. Options: -k <keyword> (search descriptions), -f <command> (one-line summary).
+
+help [OPTIONS] [BUILTIN]
+Displays documentation for Bash shell built-ins like cd, echo, and alias. Options: -d (short description), -m (manpage style).
+
+history [OPTIONS] [N]
+Displays shell command history. Pass N for the last N commands, -c to clear history, or -d <offset> to delete a specific entry.
+
+5. Terminal Control and Power Management:
+
+clear
+Clears the terminal screen. Option -x clears the visible screen while keeping scrollback history.
+
+reboot [OPTIONS]
+Restarts the system immediately. Options: -f (force immediate reboot), -p (power off instead of reboot).
+
+Sample Execution:
+$ whoami && id -un
+ubuntu
+ubuntu
+$ uname -a
+Linux ubuntu 6.5.0-28-generic #29-Ubuntu SMP x86_64 GNU/Linux
+$ uptime -p
+up 1 hour, 24 minutes
+$ date +"%Y-%m-%d %H:%M:%S"
+2026-11-26 18:10:05
+
+Result:
+All user status, privilege escalation, system telemetry, help, and terminal control commands were successfully tested and observed in the Linux terminal.

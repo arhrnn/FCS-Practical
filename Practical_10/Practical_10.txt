@@ -1,0 +1,56 @@
+Program 10:
+Title of program: Creating and Managing a GitHub Repository and Synchronizing Local and Remote Repositories
+
+Objective:
+To create a remote repository on GitHub, link a local Git repository to the remote server, push local commits, clone the repository into a secondary workspace, and synchronize updates using git fetch and git pull.
+
+Procedure:
+
+Step 1: Creating a Remote Repository on GitHub
+Log in to GitHub, click the '+' icon in the top-right corner, and select 'New repository'. Enter the repository name as 'github-sync-demo', choose Public or Private, keep README/.gitignore/license unchecked so the repo stays empty, click 'Create repository', and copy the HTTPS/SSH URL.
+
+Step 2: Creating and Linking the Local Repository
+mkdir ~/github-sync-demo
+cd ~/github-sync-demo
+git init
+echo "# GitHub Synchronization Lab" > README.md
+echo "console.log('Sync complete!');" > index.js
+git add .
+git commit -m "feat: Initial project setup"
+git branch -M main
+git remote add origin https://github.com/<username>/github-sync-demo.git
+git remote -v
+
+Step 3: Pushing Local Commits to GitHub
+Upload local commits to the remote 'origin' repository and set upstream tracking (authenticate using GitHub Personal Access Token or SSH key):
+git push -u origin main
+
+Step 4: Cloning the Remote Repository
+Simulate working on a second machine by cloning the GitHub repository into a separate directory:
+cd ~
+git clone https://github.com/<username>/github-sync-demo.git cloned_project
+cd ~/cloned_project
+git log --oneline
+
+Step 5: Making Changes in Cloned Copy and Pushing
+echo "New line added from secondary environment." >> README.md
+git add README.md
+git commit -m "docs: Update README from secondary workspace"
+git push
+
+Step 6: Pulling Remote Updates to Primary Workspace
+cd ~/github-sync-demo
+git pull origin main
+cat README.md
+git log --oneline
+
+Remote Git Commands Reference:
+- git remote add origin <url> : Links local repository to a remote URL with alias 'origin'
+- git remote -v               : Lists configured remote fetch and push URLs
+- git push -u origin main     : Uploads local commits to remote branch and sets upstream
+- git clone <url> [dir]       : Downloads a complete copy of a remote repository
+- git fetch <remote>          : Downloads remote changes without merging them
+- git pull origin main        : Fetches and merges remote changes into the current branch
+
+Result:
+A GitHub repository was successfully created, linked to a local repository, pushed, cloned into a secondary folder, and synchronized back to the primary workspace using git push, git clone, and git pull.
